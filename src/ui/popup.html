@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>GuardiaPhish</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main class="popup">
+    <h1>GuardiaPhish</h1>
+    <section class="card" aria-live="polite">
+      <div class="host" id="host">Esta página</div>
+      <strong id="level">No se analiza</strong>
+      <ul id="reasons"></ul>
+    </section>
+    <div class="row" id="actions" hidden>
+      <button id="trust">Confiar en este sitio</button>
+      <button id="block">Bloquear este sitio</button>
+      <button id="forget">Quitar mi decisión</button>
+    </div>
+    <a href="history.html" target="_blank">Ver avisos anteriores</a>
+    <small class="soft">Created By: Carlos Atencia</small>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

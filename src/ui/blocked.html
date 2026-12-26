@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Sitio detenido · GuardiaPhish</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main class="blocked"><div class="card">
+    <h1>No entres a este sitio</h1>
+    <p>GuardiaPhish detuvo <span class="host" id="host">esta página</span> porque parece querer engañarte:</p>
+    <ul id="reasons"></ul>
+    <div class="row">
+      <button class="main" id="back">Volver a un lugar seguro</button>
+      <button id="continue">Entrar de todos modos</button>
+    </div>
+    <p class="soft">Si entras, el permiso dura hasta que cierres el navegador.</p>
+  </div></main>
+  <script type="module" src="blocked.js"></script>
+</body>
+</html>

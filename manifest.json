@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GuardiaPhish",
+  "version": "2.0.0",
+  "author": "Carlos Atencia",
+  "description": "Detecta páginas que imitan a bancos y marcas conocidas. Todo el análisis ocurre en tu navegador.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "webNavigation"],
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_popup": "src/ui/popup.html", "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" } },
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "content_scripts": [{ "matches": ["http://*/*", "https://*/*"], "js": ["src/content.js"], "run_at": "document_idle" }]
+}

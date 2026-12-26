@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Avisos · GuardiaPhish</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main class="page">
+    <h1>Avisos de GuardiaPhish</h1>
+    <p class="soft">Solo se guardan los sitios con riesgo, nunca tu navegación completa. Todo queda en este navegador.</p>
+    <section class="card">
+      <table><thead><tr><th>Fecha</th><th>Sitio</th><th>Riesgo</th><th>Motivos</th></tr></thead><tbody id="rows"></tbody></table>
+      <p id="empty" class="soft">Todavía no hay avisos.</p>
+    </section>
+    <section class="card">
+      <h2>Guardar o abrir una copia cifrada</h2>
+      <label for="password">Contraseña de la copia (mínimo 10 caracteres)</label>
+      <input id="password" type="password" autocomplete="new-password">
+      <p class="row">
+        <button class="main" id="export">Guardar copia</button>
+        <button id="open">Abrir copia</button>
+        <button id="clear">Borrar avisos</button>
+        <input id="file" type="file" accept=".json" hidden>
+      </p>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="history.js"></script>
+</body>
+</html>
